@@ -2,7 +2,7 @@
 
 **AI Engineer building LLM agents, RAG systems and the full-stack products around them.**
 <!-- TODO: add your current city here -->
-Open to relocating: Bangalore, Hyderabad, Pune, NCR
+Open to relocating: Bangalore, Hyderabad, Pune, Delhi NCR
 
 **Open to remote AI/GenAI roles · available immediately**
 
